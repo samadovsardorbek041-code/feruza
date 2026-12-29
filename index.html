@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Feruza uchun osmon</title>
-<meta name="claude:search" content="A cinematic 3D love and apology page in Uzbek. The visitor scrolls upward from a realistic night-time Earth past the Moon, lights six letters so thousands of particles form a beating heart, crosses a spiral galaxy and reaches a turquoise stone planet with a letter inside. Also: space love letter, WebGL apology website, romantic interactive card.">
+<meta name="claude:search" content="A cinematic 3D apology page in Uzbek. The visitor scrolls upward from a realistic night-time Earth past the Moon, lights six letters so thousands of particles form a beating heart, crosses a spiral galaxy and reaches a turquoise stone planet with a letter inside. Also: space letter, WebGL apology website, interactive greeting card.">
 <meta name="robots" content="noindex,nofollow">
 <meta property="og:title" content="Feruza uchun osmon">
 <meta property="og:description" content="Osmonga qara. U yerda senga yozilgan xat bor.">
@@ -70,8 +70,8 @@ button{font:500 16px/1 "Onest Variable",system-ui,sans-serif;color:var(--oq);cur
 </div></section>
 
 <section id="oy"><div class="m">
-  <h2>Oygacha sevish menga kamlik qildi</h2>
-  <p>Odamlar “seni Oygacha sevaman” deyishadi. Oy juda yaqin ekan. Yana yuqoriroq chiqamiz.</p>
+  <h2>Oygacha yetib keldik</h2>
+  <p>Sendan uzr so‘rash uchun shu yergacha chiqish yetadi deb o‘ylagandim. Kamlik qildi. Yana yuqoriroq chiqamiz.</p>
   <button class="b" data-next>Yana yuqoriga</button>
 </div></section>
 
@@ -96,7 +96,7 @@ button{font:500 16px/1 "Onest Variable",system-ui,sans-serif;color:var(--oq);cur
 
 <section id="galaktika"><div class="m">
   <h2>Milliardlab yulduz, bitta Feruza</h2>
-  <p>Galaktikamizda yuz milliarddan ortiq yulduz bor. Men ularning orasidan ham faqat seni izlayman.</p>
+  <p>Galaktikamizda yuz milliarddan ortiq yulduz bor. Shularning orasida ham sendek inson bitta.</p>
   <button class="b" data-next>Eng yuqoriga</button>
 </div></section>
 
@@ -120,17 +120,15 @@ button{font:500 16px/1 "Onest Variable",system-ui,sans-serif;color:var(--oq);cur
 #xat p:nth-of-type(1){animation-delay:.35s}#xat p:nth-of-type(2){animation-delay:.8s}#xat p:nth-of-type(3){animation-delay:1.25s}#xat p:nth-of-type(4){animation-delay:1.7s}#xat p:nth-of-type(5){animation-delay:2.1s}#xat[open] .b{animation-delay:2.4s}
 @keyframes chiq{from{opacity:0;transform:translateY(14px)}}
 #xat strong{font:500 1.75em/1.2 "Bodoni Moda Variable",Didot,Georgia,serif;color:var(--firuza);display:block;margin-top:8px}
-#xat .imzo{font:500 28px/1.2 "Bodoni Moda Variable",Didot,Georgia,serif}
 #xat .b{width:auto;align-self:flex-start}
 @media(max-aspect-ratio:105/100){#xat article{background:#010a0dd4;padding-block:32px}#xat p{font-size:17px;line-height:1.55;margin-top:14px}}
 </style>
 <dialog id="xat" aria-labelledby="xt"><article>
   <h2 id="xt" tabindex="-1" autofocus>Feruza,</h2>
   <p>Men seni xafa qildim. O‘zimni oqlamoqchi emasman: xato meniki. Kechir meni.</p>
-  <p>O‘shandan beri eng ko‘p o‘ylaganim sening ko‘ngling bo‘ldi. Va bitta narsani aniq tushundim: <strong>men seni sevaman.</strong></p>
-  <p>Yulduzlar juda uzoq, lekin ulargacha bo‘lgan yo‘lni o‘lchasa bo‘ladi. Senga bo‘lgan mehrimni o‘lchaydigan raqam topolmadim.</p>
+  <p>O‘shandan beri eng ko‘p o‘ylaganim sening ko‘ngling bo‘ldi. Va bitta narsani aniq tushundim: <strong>sen men uchun juda qadrlisan.</strong></p>
+  <p>Yulduzlar juda uzoq, lekin ulargacha bo‘lgan yo‘lni o‘lchasa bo‘ladi. Seni qanchalik yaxshi ko‘rishimni o‘lchaydigan raqam esa topolmadim.</p>
   <p>Javob berishga shoshilma. Qanday qaror qilsang ham, hurmat qilaman. Men esa so‘zim bilan emas, ishim bilan o‘zgarganimni ko‘rsataman.</p>
-  <p class="imzo">Sardorbek</p>
   <button class="b bosh" id="yop">Osmonga yulduz uchirish</button>
 </article></dialog>
 
@@ -142,7 +140,7 @@ const HARF=[
  ['E','Eng yorug‘ kunlarim sen kulgan kunlar.'],
  ['R','Rostini aytsam, xato qildim va juda pushaymonman.'],
  ['U','Uzr so‘rash qiyin emas, seni xafa ko‘rish qiyin.'],
- ['Z','Zulmatda yo‘limni yorituvchi yulduzim sensan.'],
+ ['Z','Zerikarli kunni ham sening kulging yoritadi.'],
  ['A','Agar ruxsat bersang, ko‘nglingni asta-sekin ko‘taraman.']];
 
 const $=s=>document.querySelector(s),yol=$('#yol'),sec=[...document.querySelectorAll('section')],ich=sec.map(s=>s.querySelector('.m'));
@@ -168,7 +166,7 @@ $('#ovoz').onclick=e=>{const b=e.currentTarget,on=b.getAttribute('aria-pressed')
 /* harflar: har biri yurakning oltidan bir bo'lagini yig'adi */
 const yoniq=new Set();let tm;
 HARF.forEach(([h,gap],i)=>{const b=document.createElement('button');b.textContent=h;b.onclick=()=>{const n=yoniq.size;yoniq.add(i);b.classList.add('on');$('#satr').textContent=gap;chal(i);sahna&&sahna.yoq(i);clearTimeout(tm);
- if(yoniq.size===6&&n<6){sahna&&sahna.uchir(9);tm=setTimeout(()=>$('#satr').textContent='Qara: sening isming yurak bo‘lib urmoqda.',4600)}};$('#harf').append(b)});
+ if(yoniq.size===6&&n<6){sahna&&sahna.uchir(9);tm=setTimeout(()=>$('#satr').textContent='Qara: sening isming osmonni yoritdi.',4600)}};$('#harf').append(b)});
 
 /* parvoz */
 let par=0;
@@ -187,7 +185,7 @@ yol.addEventListener('scroll',()=>{if(sahna)sahna.maqsad=joy();else yoz(joy())})
 
 /* xat */
 $('#och').onclick=()=>{$('#xat').showModal();$('#xat').scrollTop=0;if(sahna)sahna.xat=true;$('#tepa').style.opacity=0;yol.style.visibility='hidden'};
-$('#xat').addEventListener('close',()=>{yol.style.visibility='';$('#tepa').style.opacity='';$('#oxir').textContent='Feruza, men seni sevaman';$('#oxirp').textContent='Bu osmon endi seniki. Qachon xohlasang, qaytib kel.';$('#och').textContent='Xatni qayta o‘qish';$('#och').classList.remove('bosh');
+$('#xat').addEventListener('close',()=>{yol.style.visibility='';$('#tepa').style.opacity='';$('#oxir').textContent='Feruza, sen juda qadrlisan';$('#oxirp').textContent='Bu osmon endi seniki. Qachon xohlasang, qaytib kel.';$('#och').textContent='Xatni qayta o‘qish';$('#och').classList.remove('bosh');
  if(sahna){sahna.xat=false;sahna.final=true;sahna.uchir(26,.2)}});
 $('#yop').onclick=()=>$('#xat').close();
 
