@@ -2,12 +2,12 @@
 <html lang="uz">
 <head>
 <meta charset="utf-8">
-<title>Feruza uchun osmon</title>
+<title>Firuza uchun osmon</title>
 <meta name="claude:search" content="A cinematic 3D apology page in Uzbek. The visitor scrolls upward from a realistic night-time Earth past the Moon, lights six letters so thousands of particles form a beating heart, crosses a spiral galaxy and reaches a turquoise stone planet with a letter inside. Also: space letter, WebGL apology website, interactive greeting card.">
 <meta name="robots" content="noindex,nofollow">
-<meta property="og:title" content="Feruza uchun osmon">
+<meta property="og:title" content="Firuza uchun osmon">
 <meta property="og:description" content="Osmonga qara. U yerda senga yozilgan xat bor.">
-<meta property="og:image" content="https://samadovsardorbek041-code.github.io/feruza/rasm.jpg">
+<meta property="og:image" content="https://samadovsardorbek041-code.github.io/firuza/rasm.jpg">
 <meta name="theme-color" content="#010406">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bodoni-moda@6.0.0/opsz.css">
@@ -64,7 +64,7 @@ button{font:500 16px/1 "Onest Variable",system-ui,sans-serif;color:var(--oq);cur
 #yer .m{width:min(100%,760px)}#yer p{margin-inline:auto}
 </style>
 <section id="yer"><div class="m">
-  <h1>Feruza, osmonga qara</h1>
+  <h1>Firuza, osmonga qara</h1>
   <p>Senga aytadigan gapim yerga sig‘madi. Uni yulduzlardan ham yuqoriga qo‘yib keldim.</p>
   <button class="b bosh" data-next>Yuqoriga uchamiz</button>
 </div></section>
@@ -89,20 +89,20 @@ button{font:500 16px/1 "Onest Variable",system-ui,sans-serif;color:var(--oq);cur
 #yulduz .b{margin-top:8px}
 </style>
 <section id="yulduz"><div class="m">
-  <div id="harf" role="group" aria-label="Feruza ismining harflari"></div>
+  <div id="harf" role="group" aria-label="Firuza ismining harflari"></div>
   <p id="satr" aria-live="polite">Ismingdagi harflarni bittalab bos. Har birining ortida senga gapim bor.</p>
   <button class="b" data-next>Yana yuqoriga</button>
 </div></section>
 
 <section id="galaktika"><div class="m">
-  <h2>Milliardlab yulduz, bitta Feruza</h2>
+  <h2>Milliardlab yulduz, bitta Firuza</h2>
   <p>Galaktikamizda yuz milliarddan ortiq yulduz bor. Shularning orasida ham sendek inson bitta.</p>
   <button class="b" data-next>Eng yuqoriga</button>
 </div></section>
 
 <section id="sayyora"><div class="m">
   <h2 id="oxir">Hammasidan yuqorida sen turibsan</h2>
-  <p id="oxirp">Bu sayyora firuza toshidan. Uning ismi ham Feruza. Ichida senga yozilgan xat bor.</p>
+  <p id="oxirp">Bu sayyora firuza toshidan. Uning ismi ham Firuza. Ichida senga yozilgan xat bor.</p>
   <button class="b bosh" id="och">Xatni ochish</button>
 </div></section>
 </main>
@@ -124,7 +124,7 @@ button{font:500 16px/1 "Onest Variable",system-ui,sans-serif;color:var(--oq);cur
 @media(max-aspect-ratio:105/100){#xat article{background:#010a0dd4;padding-block:32px}#xat p{font-size:17px;line-height:1.55;margin-top:14px}}
 </style>
 <dialog id="xat" aria-labelledby="xt"><article>
-  <h2 id="xt" tabindex="-1" autofocus>Feruza,</h2>
+  <h2 id="xt" tabindex="-1" autofocus>Firuza,</h2>
   <p>Men seni xafa qildim. O‘zimni oqlamoqchi emasman: xato meniki. Kechir meni.</p>
   <p>O‘shandan beri eng ko‘p o‘ylaganim sening ko‘ngling bo‘ldi. Va bitta narsani aniq tushundim: <strong>sen men uchun juda qadrlisan.</strong></p>
   <p>Yulduzlar juda uzoq, lekin ulargacha bo‘lgan yo‘lni o‘lchasa bo‘ladi. Seni qanchalik yaxshi ko‘rishimni o‘lchaydigan raqam esa topolmadim.</p>
@@ -137,7 +137,7 @@ button{font:500 16px/1 "Onest Variable",system-ui,sans-serif;color:var(--oq);cur
 /* ---- MATNLAR: harflar ortidagi gaplarni shu yerda o'zgartirish mumkin ---- */
 const HARF=[
  ['F','Fikrim qayerda bo‘lmasin, oxiri senga qaytadi.'],
- ['E','Eng yorug‘ kunlarim sen kulgan kunlar.'],
+ ['I','Ishon, eng yorug‘ kunlarim sen kulgan kunlar.'],
  ['R','Rostini aytsam, xato qildim va juda pushaymonman.'],
  ['U','Uzr so‘rash qiyin emas, seni xafa ko‘rish qiyin.'],
  ['Z','Zerikarli kunni ham sening kulging yoritadi.'],
@@ -185,7 +185,7 @@ yol.addEventListener('scroll',()=>{if(sahna)sahna.maqsad=joy();else yoz(joy())})
 
 /* xat */
 $('#och').onclick=()=>{$('#xat').showModal();$('#xat').scrollTop=0;if(sahna)sahna.xat=true;$('#tepa').style.opacity=0;yol.style.visibility='hidden'};
-$('#xat').addEventListener('close',()=>{yol.style.visibility='';$('#tepa').style.opacity='';$('#oxir').textContent='Feruza, sen juda qadrlisan';$('#oxirp').textContent='Bu osmon endi seniki. Qachon xohlasang, qaytib kel.';$('#och').textContent='Xatni qayta o‘qish';$('#och').classList.remove('bosh');
+$('#xat').addEventListener('close',()=>{yol.style.visibility='';$('#tepa').style.opacity='';$('#oxir').textContent='Firuza, sen juda qadrlisan';$('#oxirp').textContent='Bu osmon endi seniki. Qachon xohlasang, qaytib kel.';$('#och').textContent='Xatni qayta o‘qish';$('#och').classList.remove('bosh');
  if(sahna){sahna.xat=false;sahna.final=true;sahna.uchir(26,.2)}});
 $('#yop').onclick=()=>$('#xat').close();
 
